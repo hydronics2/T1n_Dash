@@ -41,6 +41,12 @@ flowchart LR
 </p>
 <p><em>Left: the prototype K-line shield for an Arduino Mega. Right: early layout of the plug-in end unit.</em></p>
 
+<p>
+<img src="display/images/1_main.png" alt="Main page" width="45%">
+<img src="display/images/8_trans.png" alt="Transmission page" width="45%">
+</p>
+<p><em>Display pages (simulator, real drive data). All nine pages: <a href="display/">display/</a>.</em></p>
+
 | Stage | Folder | Status |
 |---|---|---|
 | Reverse engineering the module data (K-line captures vs. a scan tool) | `docs/` | ongoing |

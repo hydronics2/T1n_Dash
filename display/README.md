@@ -13,4 +13,17 @@
 The display is the I2C master and reads the interface board (I2C slave at address 0x42) through its
 I2C-OUT connector (HY2.0-4P): pin 1 SCL (IO16), pin 2 SDA (IO15), pin 3 3.3 V, pin 4 GND.
 
-The display firmware (pages, fault list, shift history) will be added here.
+## Screens
+
+Nine pages, swiped left and right. These shots are from the PC simulator, fed with data the interface
+board recorded on a real drive (12-15, cruising in 5th). Tiles showing "--" are values not decoded yet.
+
+| | |
+|---|---|
+| ![Main](images/1_main.png) Main: gear, economy, trip, temperatures | ![Engine](images/2_more.png) Engine: fuel system, injection, oil |
+| ![Faults](images/3_faults.png) Fault codes: scan, clear, acknowledge | ![Climate](images/4_env.png) Climate |
+| ![Buttons](images/5_buttons.png) Switches and cluster buttons | ![Wheels](images/6_wheels.png) Wheel speed sensors |
+| ![Powertrain](images/7_power.png) Powertrain speeds, gear ratio | ![Transmission](images/8_trans.png) Transmission: valves, lockup, shift history |
+| ![Clock](images/9_time.png) Date and time | |
+
+The display firmware will be added here.
