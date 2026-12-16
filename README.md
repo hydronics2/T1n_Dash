@@ -12,7 +12,7 @@ Currently tested on a 2003 OM612, OM647 coming soon.
 <p><img src="display/images/in_use.jpg" alt="T1n_Dash on the dash of the van, in 5th gear" width="80%"></p>
 <p><em>On the van: main page while driving in 5th.</em></p>
 
-**Want one?** Nothing is for sale yet. If you'd consider buying a ready-made kit, give issue #1 a 👍 so we can gauge interest:
+**Want one?** Nothing is for sale yet. If you'd consider buying a T1n OBD adapter, give issue #1 a 👍 so we can gauge interest:
 
 [![I'd buy one](https://img.shields.io/badge/%F0%9F%91%8D%20I'd%20buy%20one-click%20here-2ea44f?style=for-the-badge)](https://github.com/hydronics2/T1n_Dash/issues/1)
 
