@@ -7,7 +7,7 @@ single-wire K-lines at the diagnostic port. T1n_Dash reads them with a small int
 results on a 5" touch display: engine and transmission data, climate, warning states, fault codes, and a
 long-term log of transmission shifts. Thanks to calbiker on the sprinter forums for starting me on this project.
 
-Currently tested on a 2003 OM612.
+Currently tested on a 2003 OM612, OM647 coming soon.
 
 <p><img src="display/images/in_use.jpg" alt="T1n_Dash on the dash of the van, in 5th gear" width="80%"></p>
 <p><em>On the van: main page while driving in 5th.</em></p>
