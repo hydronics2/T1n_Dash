@@ -7,7 +7,7 @@ single-wire K-lines at the diagnostic port. T1n_Dash reads them with a small int
 results on a 5" touch display: engine and transmission data, climate, warning states, fault codes, and a
 long-term log of transmission shifts.
 
-Most open-source T1N projects target the 2004–2006 OM647. This one is built and tested on a 2003 OM612.
+Currently tested on a 2003 OM612.
 
 <p><img src="display/images/in_use.jpg" alt="T1n_Dash on the dash of the van, in 5th gear" width="80%"></p>
 <p><em>On the van: main page while driving in 5th.</em></p>
