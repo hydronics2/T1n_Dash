@@ -5,7 +5,7 @@ A live dashboard for the 2002–2003 Dodge / Freightliner / Mercedes Sprinter (T
 The T1N has no CAN bus. Its engine, transmission, climate and instrument cluster modules talk KWP2000 over
 single-wire K-lines at the diagnostic port. T1n_Dash reads them with a small interface board and shows the
 results on a 5" touch display: engine and transmission data, climate, warning states, fault codes, and a
-long-term log of transmission shifts.
+long-term log of transmission shifts. Thanks to calbiker on the sprinter forums for starting me on this project.
 
 Currently tested on a 2003 OM612.
 
