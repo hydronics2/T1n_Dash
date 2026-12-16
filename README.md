@@ -23,7 +23,7 @@ flowchart LR
         K["3 isolated K-line<br/>channels"]
         FW["Firmware: poll, decode,<br/>faults, shift logging"]
     end
-    subgraph Panel["Display (CrowPanel 5&quot; ESP32-S3)"]
+    subgraph Panel["Display (CrowPanel 5-inch, ESP32-S3)"]
         UI["Gauges, pages,<br/>fault list, shift history"]
     end
     ECM --> K
