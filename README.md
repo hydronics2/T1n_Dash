@@ -1,0 +1,64 @@
+# T1n_Dash
+
+A live dashboard for the 2002–2003 Dodge / Freightliner / Mercedes Sprinter (T1N, OM612 diesel).
+
+The T1N has no CAN bus. Its engine, transmission, climate and instrument cluster modules talk KWP2000 over
+single-wire K-lines at the diagnostic port. T1n_Dash reads them with a small interface board and shows the
+results on a 5" touch display: engine and transmission data, climate, warning states, fault codes, and a
+long-term log of transmission shifts.
+
+Most open-source T1N projects target the 2004–2006 OM647. This one is built and tested on a 2003 OM612.
+
+## Pipeline
+
+```mermaid
+flowchart LR
+    subgraph Van["2003 Sprinter (OM612)"]
+        ECM["ECM 0x12<br/>DLC pin 7"]
+        TCM["TCM 0x20<br/>DLC pin 11"]
+        ATC["Climate 0x50<br/>DLC pin 15"]
+        IC["Cluster 0x69<br/>DLC pin 15"]
+    end
+    subgraph Mega["Interface board (Arduino Mega shield)"]
+        K["3 isolated K-line<br/>channels"]
+        FW["Firmware: poll, decode,<br/>faults, shift logging"]
+    end
+    subgraph Panel["Display (CrowPanel 5&quot; ESP32-S3)"]
+        UI["Gauges, pages,<br/>fault list, shift history"]
+    end
+    ECM --> K
+    TCM --> K
+    ATC --> K
+    IC --> K
+    K --> FW
+    FW -- "I2C, text protocol" --> UI
+    UI -- "scan / clear / poll rates" --> FW
+```
+
+| Stage | Folder | Status |
+|---|---|---|
+| Reverse engineering the module data (K-line captures vs. a scan tool) | `docs/` | ongoing |
+| Interface hardware (K-line shield) | `hardware/` | built, in use on the van |
+| Mega firmware (read, decode, send) | `mega/` | first van runs |
+| Display firmware (UI, logging) | `display/` | in development |
+
+## Repository layout
+
+```
+docs/       protocol notes, decoded data map, display link spec
+hardware/   interface board (schematic, PCB, BOM)
+mega/       firmware for the interface board
+display/    firmware for the touch display
+```
+
+Content is added here as pieces are finished and checked on the van. See [docs/ROADMAP.md](docs/ROADMAP.md).
+
+## Status
+
+Early development. Nothing here is a finished product. Values marked unverified have not been confirmed
+against a scan tool on this van.
+
+## Safety
+
+The firmware only reads data, plus clearing fault codes when the user asks. Connecting anything to a
+vehicle's diagnostic port is at your own risk.

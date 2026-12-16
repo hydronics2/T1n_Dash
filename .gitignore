@@ -1,0 +1,14 @@
+# build output
+build/
+*.elf
+*.hex
+*.bin
+.pio/
+# editor and OS
+.vscode/
+.DS_Store
+*~
+# KiCad backups
+*-backups/
+*.kicad_prl
+fp-info-cache
