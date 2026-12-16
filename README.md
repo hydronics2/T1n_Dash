@@ -17,6 +17,9 @@ Currently tested on a 2003 OM612, OM647 coming soon.
 [![I'd buy one](https://img.shields.io/badge/%F0%9F%91%8D%20I'd%20buy%20one-click%20here-2ea44f?style=for-the-badge)](https://github.com/hydronics2/T1n_Dash/issues/1)
 [![Get notified](https://img.shields.io/badge/%E2%9C%89%EF%B8%8F%20Get%20notified-interest%20form-0969da?style=for-the-badge)](https://docs.google.com/forms/d/e/1FAIpQLScwWgQgKeOhoiDBZy4G-wkDz78Y_Prj9KthkpxYXLBgPM4PPQ/viewform)
 
+<p><img src="display/images/dash_tour.gif" alt="Tour of the nine display pages" width="80%"></p>
+<p><em>All nine display pages (simulator, replaying data recorded on a real drive). Stills: <a href="display/">display/</a>.</em></p>
+
 ## Pipeline
 
 ```mermaid
@@ -48,12 +51,6 @@ flowchart LR
 <img src="hardware/images/end_unit_top.png" alt="End unit, early layout" width="45%">
 </p>
 <p><em>Left: the prototype K-line shield for an Arduino Mega. Right: early layout of the plug-in end unit.</em></p>
-
-<p>
-<img src="display/images/1_main.png" alt="Main page" width="45%">
-<img src="display/images/8_trans.png" alt="Transmission page" width="45%">
-</p>
-<p><em>Display pages (simulator, real drive data). All nine pages: <a href="display/">display/</a>.</em></p>
 
 | Stage | Folder | Status |
 |---|---|---|
