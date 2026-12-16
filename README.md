@@ -48,6 +48,13 @@ flowchart LR
 | Mega firmware (read, decode, send) | `mega/` | first van runs |
 | Display firmware (UI, logging) | `display/` | in development |
 
+## Hardware
+
+| Part | What | Link |
+|---|---|---|
+| Interface board | K-line shield for an Arduino Mega (prototype) | [hardware/](hardware/) |
+| Display | Elecrow CrowPanel Advance 5.0" (ESP32-S3, 800 × 480 IPS touch) | [Elecrow shop](https://www.elecrow.com/crowpanel-advance-5-0-hmi-esp32-ai-display-800x480-ips-artificial-intelligent-touch-screen.html), [details](display/) |
+
 ## Repository layout
 
 ```
