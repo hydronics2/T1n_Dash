@@ -35,6 +35,12 @@ flowchart LR
     UI -- "scan / clear / poll rates" --> FW
 ```
 
+<p>
+<img src="hardware/images/prototype_mega_shield.png" alt="Prototype K-line shield" width="45%">
+<img src="hardware/images/end_unit_top.png" alt="End unit, early layout" width="45%">
+</p>
+<p><em>Left: the prototype K-line shield for an Arduino Mega. Right: early layout of the plug-in end unit.</em></p>
+
 | Stage | Folder | Status |
 |---|---|---|
 | Reverse engineering the module data (K-line captures vs. a scan tool) | `docs/` | ongoing |
