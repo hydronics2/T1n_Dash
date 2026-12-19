@@ -86,3 +86,7 @@ against a scan tool on this van.
 
 The firmware only reads data, plus clearing fault codes when the user asks. Connecting anything to a
 vehicle's diagnostic port is at your own risk.
+
+## Privacy
+
+Android app privacy policy: [PRIVACY.md](PRIVACY.md)
