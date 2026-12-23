@@ -49,10 +49,10 @@ flowchart LR
 ```
 
 <p>
-<img src="hardware/images/prototype_mega_shield.png" alt="Prototype K-line shield" width="45%">
-<img src="hardware/images/end_unit_top.png" alt="End unit, early layout" width="45%">
+<img src="hardware/images/end_unit_v1_top.png" alt="OBD Adapter v1.0, top" width="45%">
+<img src="hardware/images/end_unit_v1_back.png" alt="OBD Adapter v1.0, back" width="45%">
 </p>
-<p><em>Left: the prototype K-line shield for an Arduino Mega. Right: early layout of the plug-in end unit.</em></p>
+<p><em>T1n Dash OBD Adapter v1.0, the plug-in end unit.</em></p>
 
 | Stage | Folder | Status |
 |---|---|---|
