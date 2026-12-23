@@ -14,13 +14,18 @@ The development board. It plugs into an Arduino Mega and connects to the van's d
 
 Built and in use on the van since December 2026.
 
-## End unit: plug-in OBD reader (early layout)
+## End unit: T1n Dash OBD Adapter v1.0
 
 <p>
-<img src="images/end_unit_top.png" alt="End unit, top" width="48%">
-<img src="images/end_unit_connector.png" alt="End unit, connector side" width="48%">
+<img src="images/end_unit_v1_top.png" alt="OBD Adapter v1.0, top" width="48%">
+<img src="images/end_unit_v1_back.png" alt="OBD Adapter v1.0, back" width="48%">
 </p>
 
-The goal: a small board that plugs straight into the DLC, with an ESP32 module talking to the display. It's a rough first layout, not built yet.
+A small board that plugs straight into the DLC. ESP32-S3, the same three K-lines and tach input, USB-C for flashing.
 
-Schematics, PCB files and the BOM will be added here.
+Display options:
+- Elecrow CrowPanel 5" (I2C)
+- Android app (Bluetooth LE)
+- iPhone app (Bluetooth LE, planned)
+
+Layout done, not built yet. Schematics, PCB files and the BOM will be added here.
