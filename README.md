@@ -18,7 +18,9 @@ Currently tested on a 2003 OM612, OM647 coming soon.
 [![Get notified](https://img.shields.io/badge/%E2%9C%89%EF%B8%8F%20Get%20notified-interest%20form-0969da?style=for-the-badge)](https://docs.google.com/forms/d/e/1FAIpQLScwWgQgKeOhoiDBZy4G-wkDz78Y_Prj9KthkpxYXLBgPM4PPQ/viewform)
 
 <p><img src="display/images/dash_tour.gif" alt="Tour of the nine display pages" width="80%"></p>
-<p><em>All nine display pages (simulator, replaying data recorded on a real drive). Stills: <a href="display/">display/</a>.</em></p>
+<p><em>All nine pages (simulator, replaying data recorded on a real drive). Stills: <a href="display/">display/</a>.</em></p>
+
+**Display options:** Android app (in testing), iPhone app (coming soon), or an Elecrow 5" touch display (I2C cable). [More](display/)
 
 ## Pipeline
 

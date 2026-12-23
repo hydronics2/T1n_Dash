@@ -1,5 +1,13 @@
 # display
 
+Three ways to show the data. They all use the same pages:
+
+| Option | Link to the adapter | Status |
+|---|---|---|
+| Android app | Bluetooth (BLE) | in testing on Google Play |
+| iPhone app | Bluetooth (BLE) | coming soon |
+| Elecrow CrowPanel 5" display | I2C cable | working on the van |
+
 ## Hardware: Elecrow CrowPanel Advance 5.0" (ESP32-S3)
 
 - 5.0" IPS touch screen, 800 × 480, capacitive touch
@@ -15,8 +23,9 @@ I2C-OUT connector (HY2.0-4P): pin 1 SCL (IO16), pin 2 SDA (IO15), pin 3 3.3 V, p
 
 ## Screens
 
-Nine pages, swiped left and right. These shots are from the PC simulator, fed with data the interface
-board recorded on a real drive (12-15, cruising in 5th). Tiles showing "--" are values not decoded yet.
+Nine pages, swiped left and right. They look the same on the Android app and the Elecrow display.
+These shots are from the PC simulator, fed with data the interface board recorded on a real drive
+(12-15, cruising in 5th). Tiles showing "--" are values not decoded yet.
 
 | | |
 |---|---|
@@ -24,6 +33,6 @@ board recorded on a real drive (12-15, cruising in 5th). Tiles showing "--" are 
 | ![Faults](images/3_faults.png) Fault codes: scan, clear, acknowledge | ![Climate](images/4_env.png) Climate |
 | ![Buttons](images/5_buttons.png) Switches and cluster buttons | ![Wheels](images/6_wheels.png) Wheel speed sensors |
 | ![Powertrain](images/7_power.png) Powertrain speeds, gear ratio | ![Transmission](images/8_trans.png) Transmission: valves, lockup, shift history |
-| ![Clock](images/9_time.png) Date and time | |
+| ![Module info](images/9_info.png) Module info: part numbers, software versions | |
 
 The display firmware will be added here.
